@@ -1,6 +1,6 @@
 # AI Agent Orchestration (.NET)
 
-[![CI](https://github.com/SEU-USUARIO/ai-agent-orchestration-dotnet/actions/workflows/ci.yml/badge.svg)](https://github.com/SEU-USUARIO/ai-agent-orchestration-dotnet/actions/workflows/ci.yml)
+[![CI](https://github.com/adrianojament/github-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/adrianojament/github-portfolio/actions/workflows/ci.yml)
 [![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4)](https://dotnet.microsoft.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
